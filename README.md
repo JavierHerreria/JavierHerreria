@@ -1,16 +1,33 @@
-## Hi there 👋
+# Javier Herrería Martín
 
-<!--
-**JavierHerreria/JavierHerreria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de cuarto de Ingeniería Informática en la Universidad de Valladolid (Segovia).
 
-Here are some ideas to get you started:
+Desarrollo aplicaciones web y móviles para resolver problemas reales de pequeños negocios. **Busco prácticas de desarrollo fullstack para el segundo cuatrimestre del curso 2026/27.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## En qué trabajo
+
+**Sistema de gestión modular para pymes (TFG)** · en desarrollo
+Aplicación modular que se adapta a cada negocio para simplificar sus tareas diarias.
+PostgreSQL con seguridad a nivel de fila · React Native con Expo
+
+**Gestión de turnos y pagos** · en uso
+Herramienta propia para organizar turnos, nóminas y pagos de un equipo de 18 personas. Redujo la gestión semanal de 12 horas a 2.
+
+> Mis repositorios son privados porque son proyectos en desarrollo o de uso interno. Si quieres ver alguno, escríbeme y te lo enseño.
+
+## Tecnologías
+
+- **Lenguajes:** TypeScript, JavaScript, SQL
+- **Frontend y móvil:** React, Next.js, React Native (Expo)
+- **Backend:** Node.js, Express, Prisma
+- **Bases de datos:** PostgreSQL, MySQL, Supabase
+- **Herramientas:** Git, GitHub, Claude Code
+
+## Cómo trabajo
+
+Me encargo de los requisitos, el modelo de datos y la arquitectura, y uso IA para acelerar la implementación, revisando el resultado.
+
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/javierherreriamartin)
+- [javierherreriamartin@gmail.com](mailto:javierherreriamartin@gmail.com)
