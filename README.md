@@ -13,7 +13,12 @@ PostgreSQL con seguridad a nivel de fila · React Native con Expo
 **Gestión de turnos y pagos** · en uso<br>
 Herramienta propia para organizar turnos, nóminas y pagos de un equipo de 18 personas. Redujo la gestión semanal de 12 horas a 2.
 
-> Mis repositorios son privados porque son proyectos en desarrollo o de uso interno. Si quieres ver alguno, escríbeme y te lo enseño.
+**[fest.io](https://github.com/JavierHerreria/festio)** · proyecto universitario en equipo<br>
+Plataforma web para publicar festivales, vender abonos y generar entradas con QR.<br>
+React · TypeScript · Express · PostgreSQL
+
+> El resto de mis repositorios son privados porque son proyectos en desarrollo o de uso interno.<br>
+> Si quieres ver alguno, escríbeme y te lo enseño.
 
 ## Tecnologías
 
